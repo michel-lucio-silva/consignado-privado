@@ -9,7 +9,7 @@
 | Consignatária | Instituição financeira habilitada que concede o crédito. | `Consignataria` |
 | Empregador | Empresa que desconta a parcela em folha e repassa o valor. | `Empregador` |
 | Vínculo | Relação de emprego do tomador registrada no eSocial. Um tomador pode ter mais de um vínculo. | `Vinculo` |
-| Margem consignável | Valor máximo de parcela permitido para o vínculo, limitado a 30% do salário bruto. | `MargemConsignavel` |
+| Margem consignável | Valor máximo de parcela permitido para o vínculo, limitado a 35% da remuneração disponível. | `MargemConsignavel` |
 | Margem disponível | Margem consignável menos a soma das parcelas ativas do vínculo. | `MargemDisponivel` |
 | Averbação | Reserva da parcela na margem do vínculo, que passa a ser descontada em folha. | `Averbacao` |
 | Parcela | Valor mensal descontado em folha referente a um contrato. | `Parcela` |
